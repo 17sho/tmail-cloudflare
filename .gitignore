@@ -1,0 +1,35 @@
+# Dependencies and build/cache output
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Cloudflare/Wrangler local state
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Backups and temporary files
+*.bak
+*.bak-*
+*.backup
+*~
+.DS_Store
+
+# Editors
+.vscode/
+.idea/

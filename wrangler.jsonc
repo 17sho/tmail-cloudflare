@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "tmail-cloudflare",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-04",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "routes": [{"pattern":"email.23cm.me/*","zone_name":"23cm.me"}],
+  "vars": {"IMAP_HOST":"imap.qq.com","IMAP_PORT":"993"},
+  "d1_databases": [{"binding":"DB","database_name":"tmail-free-db","database_id":"077e465a-5eab-413e-83ce-490270d25238"}],
+  "observability": {"enabled":true,"head_sampling_rate":0.01}
+}

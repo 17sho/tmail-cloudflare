@@ -1,0 +1,12 @@
+{
+  "name": "tmail-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {"postal-mime": "2.7.5"},
+  "devDependencies": {"@cloudflare/workers-types": "latest", "typescript": "latest", "vitest": "latest", "wrangler": "4.118.0"}
+}
