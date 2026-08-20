@@ -1,6 +1,34 @@
-# tmail-cloudflare
+# TMail 邮箱取件与验证码查询系统 — Cloudflare Workers / D1 版
 
-`email.23cm.me` 的 Cloudflare Workers 邮件查询系统。Worker 通过 TCP Socket 连接 IMAPS，按目标收件地址查询最近邮件；管理后台支持多邮箱源、查询设置、验证码规则、黑名单、临时分享链接、查询记录、统计、性能和健康状态。
+多邮箱源 IMAP 邮件取件与验证码查询系统。用户输入目标收件地址即可查看最近邮件和验证码；管理员可统一管理邮箱源、查询规则、黑名单、临时链接、记录、性能与健康状态。
+
+> 本仓库是 **Cloudflare Workers / D1 版**。VPS / Flask 版请访问：[17sho/tmail-vps](https://github.com/17sho/tmail-vps)。
+
+## 双版本
+
+| 版本 | 仓库 | 适用环境 |
+|---|---|---|
+| Cloudflare Workers / D1 | [17sho/tmail-cloudflare](https://github.com/17sho/tmail-cloudflare) | Cloudflare Workers 与 D1 |
+| VPS / Flask | [17sho/tmail-vps](https://github.com/17sho/tmail-vps) | Linux VPS、Windows 或其他可运行 Python 的主机 |
+
+两个版本的主要用户功能和后台操作基本一致，部署方式与数据存储不同。
+
+## 支持的邮箱
+
+后台内置以下 IMAP Provider 预设，并支持自定义 IMAP：
+
+- Gmail / Google Workspace
+- QQ 邮箱
+- Outlook / Hotmail / Microsoft 365
+- iCloud Mail
+- 163 邮箱
+- 126 邮箱
+- 新浪邮箱
+- Yahoo Mail
+- Zoho Mail
+- 自定义 IMAP 服务器
+
+> 邮箱服务商必须允许 IMAP 登录。开启两步验证后，通常需要使用服务商生成的授权码或 App Password，而不是网页登录密码。
 
 ## 架构
 
